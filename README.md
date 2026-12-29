@@ -1,10 +1,10 @@
 # El error que no se veía en el papel
 
+**Trusted** · [Payments](https://github.com/yeremivr/trusted-payments) · **Access** · [Encryption](https://github.com/yeremivr/trusted-encryption)
+
 Diseñamos la seguridad de un banco ficticio, la revisamos varias veces y parecía correcta. Después convertimos sus políticas en código, las pusimos a prueba y apareció un camino abierto desde la zona expuesta a Internet hasta el directorio que guarda las cuentas del personal.
 
 La causa cabía en una palabra. Una regla permitía iniciar sesión a los «servidores», y el servidor web, el más expuesto de todos, también era un servidor.
-
-> **Trusted** es una serie sobre confianza digital. [Payments](https://github.com/yeremivr/trusted-payments) pregunta quién puede confirmar un pago; **Access**, quién puede entrar; [Encryption](https://github.com/yeremivr/trusted-encryption), cuánto tiempo seguirá siendo secreto lo que ciframos.
 
 ## Qué hace este proyecto
 
@@ -47,6 +47,12 @@ La versión 2 muestra el error. La versión 3 lo corrige y cumple los 46 casos.
 El banco no existe y todos los datos son inventados. La simulación comprueba que las políticas sean coherentes entre sí; no demuestra que un firewall real las aplique bien.
 
 Esta versión se reconstruyó a partir del informe original. Las reglas de red finales y los 46 casos provienen de ahí; el control de equipos y parte del programa se volvieron a escribir. El primer borrador se cita del informe y no está incluido.
+
+## Queda una pregunta abierta
+
+Al final, quien roba la base de datos se lleva un archivo que no puede leer. Hoy. ¿Y dentro de diez años?
+
+La respuesta está en **[Trusted Encryption](https://github.com/yeremivr/trusted-encryption)**, y puedes comprobarla con un secreto inventado por ti.
 
 ## El trabajo completo
 
