@@ -4,6 +4,8 @@ Diseñamos la seguridad de un banco ficticio, la revisamos varias veces y parec�
 
 La causa cabía en una palabra. Una regla permitía iniciar sesión a los «servidores», y el servidor web, el más expuesto de todos, también era un servidor.
 
+> **Trusted** es una serie sobre confianza digital. [Payments](https://github.com/yeremivr/trusted-payments) pregunta quién puede confirmar un pago; **Access**, quién puede entrar; [Encryption](https://github.com/yeremivr/trusted-encryption), cuánto tiempo seguirá siendo secreto lo que ciframos.
+
 ## Qué hace este proyecto
 
 Toma las reglas del banco y las somete a 46 situaciones, unas legítimas y otras no. Cada una tiene una respuesta esperada. Si el resultado es distinto, el diseño tiene un error.
@@ -44,8 +46,10 @@ La versión 2 muestra el error. La versión 3 lo corrige y cumple los 46 casos.
 
 El banco no existe y todos los datos son inventados. La simulación comprueba que las políticas sean coherentes entre sí; no demuestra que un firewall real las aplique bien.
 
-Esta versión se reconstruyó a partir del informe del curso. Las reglas de red finales y los 46 casos provienen de ahí; el control de equipos y parte del programa se volvieron a escribir. El primer borrador se cita del informe y no está incluido.
+Esta versión se reconstruyó a partir del informe original. Las reglas de red finales y los 46 casos provienen de ahí; el control de equipos y parte del programa se volvieron a escribir. El primer borrador se cita del informe y no está incluido.
 
-## Autoría
+## El trabajo completo
 
-Trabajo grupal del curso de Arquitectura de Ciberseguridad, Ingeniería de Ciberseguridad, UPC, 2026. El código se reconstruyó con apoyo de un asistente de IA.
+El [informe completo](docs/informe.pdf) desarrolla la arquitectura, los riesgos y los controles, y presenta a sus autores.
+
+UPC, 2026. El código se reconstruyó con apoyo de un asistente de IA.
