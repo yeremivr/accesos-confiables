@@ -1,6 +1,6 @@
 # El error que no se veía en el papel
 
-**Trusted** · [Payments](https://github.com/yeremivr/trusted-payments) · **Access** · [Encryption](https://github.com/yeremivr/trusted-encryption)
+**Confianza digital** · [Pagos](https://github.com/yeremivr/pagos-confiables) · **Accesos** · [Cifrado](https://github.com/yeremivr/cifrado-confiable)
 
 Diseñamos la seguridad de un banco ficticio, la revisamos varias veces y parecía correcta. Después convertimos sus políticas en código, las pusimos a prueba y apareció un camino abierto desde la zona expuesta a Internet hasta el directorio que guarda las cuentas del personal.
 
@@ -52,7 +52,7 @@ Esta versión se reconstruyó a partir del informe original. Las reglas de red f
 
 Al final, quien roba la base de datos se lleva un archivo que no puede leer. Hoy. ¿Y dentro de diez años?
 
-La respuesta está en **[Trusted Encryption](https://github.com/yeremivr/trusted-encryption)**, y puedes comprobarla con un secreto inventado por ti.
+La respuesta está en **[Cifrado confiable](https://github.com/yeremivr/cifrado-confiable)**, y puedes comprobarla con un secreto inventado por ti.
 
 ## El trabajo completo
 
